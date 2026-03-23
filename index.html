@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Truth or Dare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <main class="app">
+      <header class="hero">
+        <p class="badge">Truth • Dare • Laugh</p>
+        <h1>Truth or Dare</h1>
+        <p class="subtitle">Pass the phone, pick a prompt, and keep the energy moving.</p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Players</h2>
+          <p class="panel-note">Choose 2-6 players and add names.</p>
+        </div>
+        <div class="player-controls">
+          <label for="playerCount">Players</label>
+          <select id="playerCount">
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+          <button id="startGame" class="btn primary">Start Game</button>
+        </div>
+        <div id="playerInputs" class="player-grid"></div>
+      </section>
+
+      <section class="panel game">
+        <div class="turn-row">
+          <div>
+            <p class="turn-label" id="turnLabel">Enter names to start</p>
+            <label class="toggle">
+              <input type="checkbox" id="noRepeatToggle" />
+              <span class="toggle-track"></span>
+              <span class="toggle-label">No same player twice in a row</span>
+            </label>
+          </div>
+          <button id="resetGame" class="btn ghost">Reset</button>
+        </div>
+        <div class="prompt-card" id="promptCard">
+          <p class="prompt-text" id="promptText">Choose Truth or Dare to begin.</p>
+        </div>
+        <div class="action-row">
+          <button id="truthBtn" class="btn truth" disabled>Truth</button>
+          <button id="dareBtn" class="btn dare" disabled>Dare</button>
+          <button id="nextBtn" class="btn secondary" disabled>Next Turn</button>
+        </div>
+        <div class="update-row">
+          <button id="updateBtn" class="btn ghost">Update Prompts</button>
+          <span class="status" id="statusText">Ready for round one.</span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          Prompt source inspiration:
+          <a href="https://www.cosmopolitan.com/uk/entertainment/a32313763/truth-or-dare-questions/" target="_blank" rel="noreferrer">
+            Cosmopolitan
+          </a>
+        </p>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
